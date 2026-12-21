@@ -1,18 +1,25 @@
-/* Pastel theme overrides for MkDocs Material.
-   Shares the teal palette with the data-platform-demo dashboard. */
+/* Warm pastel terracotta theme for MkDocs Material. */
 
 [data-md-color-scheme="default"] {
-  --md-primary-fg-color: #7ccbb5;        /* pastel mint header */
-  --md-primary-fg-color--light: #a8dccd;
-  --md-primary-fg-color--dark: #55b89a;
-  --md-primary-bg-color: #123f33;        /* dark text on the pastel header */
-  --md-accent-fg-color: #0f766e;         /* deeper teal for links, readable on white */
+  --md-primary-fg-color: #e0955c;        /* pastel terracotta header */
+  --md-primary-fg-color--light: #ecb485;
+  --md-primary-fg-color--dark: #c97a3f;
+  --md-primary-bg-color: #3d2110;        /* dark text on the pastel header */
+  --md-accent-fg-color: #b5542a;         /* burnt sienna for links, readable on white */
 }
 
 [data-md-color-scheme="slate"] {
-  --md-primary-fg-color: #2e7d6c;        /* deeper pastel teal for dark mode */
-  --md-primary-fg-color--light: #55b89a;
-  --md-primary-fg-color--dark: #1f5c4f;
-  --md-primary-bg-color: #eaf7f2;
-  --md-accent-fg-color: #3fc1b0;         /* brighter pastel for links on dark bg */
+  --md-primary-fg-color: #8a4b28;        /* deeper clay for dark mode */
+  --md-primary-fg-color--light: #c97a3f;
+  --md-primary-fg-color--dark: #6b3a1f;
+  --md-primary-bg-color: #fbeee2;
+  --md-accent-fg-color: #e8a06a;         /* lighter terracotta for links on dark bg */
+}
+
+[data-md-color-scheme="default"] .md-typeset h1 {
+  color: #a64d1f;                        /* darker terracotta page titles */
+}
+
+[data-md-color-scheme="slate"] .md-typeset h1 {
+  color: #e8a06a;
 }
