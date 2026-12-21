@@ -23,6 +23,9 @@ theme:
         icon: material/weather-sunny
         name: Light mode
 
+extra_css:
+  - stylesheets/pastel.css
+
 nav:
   - Overview: index.md
   - Selected work: work.md

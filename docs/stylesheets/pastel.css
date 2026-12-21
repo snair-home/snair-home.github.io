@@ -1,0 +1,18 @@
+/* Pastel theme overrides for MkDocs Material.
+   Shares the teal palette with the data-platform-demo dashboard. */
+
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: #7ccbb5;        /* pastel mint header */
+  --md-primary-fg-color--light: #a8dccd;
+  --md-primary-fg-color--dark: #55b89a;
+  --md-primary-bg-color: #123f33;        /* dark text on the pastel header */
+  --md-accent-fg-color: #0f766e;         /* deeper teal for links, readable on white */
+}
+
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: #2e7d6c;        /* deeper pastel teal for dark mode */
+  --md-primary-fg-color--light: #55b89a;
+  --md-primary-fg-color--dark: #1f5c4f;
+  --md-primary-bg-color: #eaf7f2;
+  --md-accent-fg-color: #3fc1b0;         /* brighter pastel for links on dark bg */
+}
