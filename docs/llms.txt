@@ -1,0 +1,21 @@
+# Shailesh Nair — Lead Data Engineer
+
+> Lead data engineer working on AWS. Led a multi-million-dollar on-prem to cloud migration and was technical lead on replatforming a data platform onto serverless AWS pipelines. Owns pipelines end to end: design, ingestion, transformation, visualization. Hands-on. Works closely with stakeholders to understand the business, and favors cost-effective solutions over chasing new tools. Uses agentic coding tools and local and cloud LLMs.
+
+## Pages
+- Overview: index.md
+- Selected work: work.md
+- How I work: how-i-work.md
+- Stack: stack.md
+
+## Profiles
+- GitHub: https://github.com/snair-home
+- LinkedIn: https://www.linkedin.com/in/shailesh-nair-37b3506/
+
+## Public project
+- Live dashboard: https://snair-home.github.io/data-platform-demo/
+- Source: https://github.com/snair-home/data-platform-demo
+- Agent-readable summary: https://snair-home.github.io/data-platform-demo/llms.txt
+
+## Stack
+AWS (EC2, RDS, ECS Fargate, Lambda, S3, EFS), Terraform, dbt, Python, SQL, shell, SQL Server, MySQL, DuckDB, REDCap, QuickSight.

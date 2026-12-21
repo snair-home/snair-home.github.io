@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+
+{% block extrahead %}
+{{ super() }}
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{ page.title ~ ' · ' if page and page.title and not page.is_homepage else '' }}{{ config.site_name }}">
+<meta property="og:description" content="{{ (page.meta.description if page and page.meta and page.meta.description else config.site_description) }}">
+<meta property="og:url" content="{{ page.canonical_url if page else config.site_url }}">
+<link rel="alternate" type="text/plain" href="{{ config.site_url }}llms.txt" title="llms.txt">
+<link rel="alternate" type="text/plain" href="{{ config.site_url }}llms-full.txt" title="Full site as plain text">
+{% if page and page.is_homepage %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "mainEntity": {
+    "@type": "Person",
+    "name": "Shailesh Nair",
+    "jobTitle": "Lead Data Engineer",
+    "description": "Lead data engineer: AWS platform migration, serverless data pipelines, end-to-end data ownership.",
+    "url": "{{ config.site_url }}",
+    "knowsAbout": [
+      "Data engineering", "AWS", "Terraform", "dbt", "Python", "SQL",
+      "Serverless data pipelines", "Cloud migration", "Agentic coding", "Local and cloud LLMs"
+    ],
+    "sameAs": [
+      "https://github.com/snair-home",
+      "https://www.linkedin.com/in/shailesh-nair-37b3506/",
+      "https://github.com/snair-home/data-platform-demo"
+    ]
+  }
+}
+</script>
+{% endif %}
+{% endblock %}

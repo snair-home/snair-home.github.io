@@ -1,0 +1,40 @@
+site_name: Shailesh Nair — Lead Data Engineer
+site_description: Shailesh Nair, Lead Data Engineer — AWS platform migration, serverless pipelines, end-to-end data ownership.
+site_url: https://snair-home.github.io/
+
+hooks:
+  - hooks/ai_files.py
+
+theme:
+  name: material
+  custom_dir: overrides
+  features:
+    - navigation.sections
+    - content.code.copy
+  palette:
+    - scheme: default
+      primary: indigo
+      toggle:
+        icon: material/weather-night
+        name: Dark mode
+    - scheme: slate
+      primary: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Light mode
+
+nav:
+  - Overview: index.md
+  - Selected work: work.md
+  - How I work: how-i-work.md
+  - Stack: stack.md
+
+markdown_extensions:
+  - admonition
+  - tables
+  - attr_list
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
