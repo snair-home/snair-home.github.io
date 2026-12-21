@@ -36,4 +36,3 @@ As agents take on more of the writing, testing and validating of code, the most 
 
 - LinkedIn: [linkedin.com/in/shailesh-nair-37b3506](https://www.linkedin.com/in/shailesh-nair-37b3506/)
 
-<!-- TODO: add contact email -->

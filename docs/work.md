@@ -36,7 +36,7 @@ flowchart LR
 **Problem.** A legacy on-premises system needed to move to AWS with limited downtime and a fixed budget.
 **Approach.** Phased plan with a staging environment, rehearsed cutover and a written restore runbook. Infrastructure defined as code from the start, and risk controls agreed with stakeholders before each phase.
 **Stack.** Terraform, EC2, RDS (SQL Server), S3, ALB, IAM.
-**Outcome.** Multi-million-dollar program delivered through a controlled production cutover. <!-- TODO: add a shareable metric, e.g. downtime window, systems moved -->
+**Outcome.** Multi-million-dollar program delivered through a controlled production cutover.
 
 ```mermaid
 flowchart LR

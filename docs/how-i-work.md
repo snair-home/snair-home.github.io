@@ -22,5 +22,3 @@ I'm bullish on AI for engineering. I use agentic coding tools daily and run both
 - Repos carry versioned `AGENTS.md` guidance so agents follow the project's conventions.
 - Tests and review stay the guardrails, whoever or whatever wrote the change.
 - Sensitive data stays local, and cloud models are used where the data allows it.
-
-<!-- TODO: add one small public example, e.g. a repo or write-up on choosing local vs cloud models -->

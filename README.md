@@ -20,5 +20,4 @@ mkdocs serve
 
 - Content lives in `docs/`. Edit the Markdown and push.
 - `docs/llms.txt` is a plain-text summary for agents; keep it in step with the pages.
-- Search for `TODO` to find placeholders: LinkedIn, contact email, metrics and a public AI example.
 
