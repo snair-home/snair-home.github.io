@@ -22,6 +22,3 @@ mkdocs serve
 - `docs/llms.txt` is a plain-text summary for agents; keep it in step with the pages.
 - Search for `TODO` to find placeholders: LinkedIn, contact email, metrics and a public AI example.
 
-## Before you publish
-
-Keep employer-specific names, ticket IDs, account IDs, bucket names, hostnames, partner names and dates out of the content. The site is public and indexed.
